@@ -11,9 +11,9 @@ The aim of the project is to learn how to use Android functionnalities like:
 
 ## Collaborators
 
-Mme. Rizzotti Aïcha, Educational support;
-Mme. Németh Julia, Student & developper
-M. Lovis Thomas, Student & developper
+Mme. Rizzotti Aïcha, Educational support;  
+Mme. Németh Julia, Student & developper  
+M. Lovis Thomas, Student & developper  
 M. Kevin Vulliemin, Student & developper
 
 ## Links
