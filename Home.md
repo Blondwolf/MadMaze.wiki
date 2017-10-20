@@ -5,7 +5,9 @@
 This project is a 2D Puzzle-Game for 2 players with 2 android phones.
 You won't be able to play this game alone in the firsts versions.
 
-The aim of the project is to 
+The aim of the project is to learn how to use Android functionnalities like:
+- Using of sensors
+- Using of communication between 2 or N mobiles
 
 ## Collaborators
 
